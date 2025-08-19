@@ -1,0 +1,19 @@
+total AMC problems: 2,938
+total AMC problems successfully scraped: 2,049
+total AMC problems that had diagrams: 551 (not captured)
+total AMC problems irrecoverable due to no boxing: 119 (not captured)
+total AMC problems that were unable to be recovered / failed: 219
+
+total AHSME problems: 1,712
+total AHSME problems successfully scraped: 1,140
+total AHSME problems that had diagrams: 302 (not captured)
+total AMC problems irrecoverable due to no boxing: 106 (not captured)
+total AMC problems that were unable to be recovered / failed: 164
+
+
+Aggregate:
+total of 4650 problems
+successfully scraped: 3189
+diagrammed: 803 (not captured)
+not boxed: 125
+failure: 383

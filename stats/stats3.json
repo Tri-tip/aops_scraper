@@ -1,0 +1,32 @@
+{
+    "total-problems": 577,
+    "parsed-problems": 437,
+    "diagram-problems": 76,
+    "unboxed-problems": 9,
+    "errored-problems": 55,
+    "tests-completed": [
+        ["AMC_10B", 2002],
+        ["AMC_10B", 2003],
+        ["AMC_10B", 2004],
+        ["AMC_10B", 2005],
+        ["AMC_10B", 2006],
+        ["AMC_10B", 2007],
+        ["AMC_10B", 2008],
+        ["AMC_10B", 2009],
+        ["AMC_10B", 2010],
+        ["AMC_10B", 2011],
+        ["AMC_10B", 2012],
+        ["AMC_10B", 2013],
+        ["AMC_10B", 2014],
+        ["AMC_10B", 2015],
+        ["AMC_10B", 2016],
+        ["AMC_10B", 2017],
+        ["AMC_10B", 2018],
+        ["AMC_10B", 2019],
+        ["AMC_10B", 2020],
+        ["AMC_10B", 2021],
+        ["AMC_10B", 2022],
+        ["AMC_10B", 2023],
+        ["AMC_10B", 2024]
+    ]
+}
